@@ -1,5 +1,5 @@
-[Home][Main.md]
+[[Home|Main]]
 
-[Getting Started][getting-started.md]
+[[Getting Started|getting-started]]
 
-[FAQ][faq/linx_faq.md]
+[[FAQ|faq/linx_faq.md]]
