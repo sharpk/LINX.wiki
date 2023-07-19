@@ -2,4 +2,4 @@
 
 [[Getting Started|getting-started]]
 
-[[FAQ|faq/linx_faq]]
+[[FAQ|linx_faq]]
